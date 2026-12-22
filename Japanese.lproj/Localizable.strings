@@ -284,7 +284,7 @@
 "Done." = "完了しました。";
 
 /* NBSettings/NBAuthorization.m:170 */
-"Only the user at the computer's screen can change this." = "これを変更できるのは、このコンピュータの画面の前にいるユーザだけです。";
+"Only the user at the computer's screen can change this." = "画面の前にいるユーザだけが変更できます。";
 
 /* NBSettings/NBAuthorization.m:172 */
 "You aren't allowed to change this." = "これを変更する権限がありません。";
