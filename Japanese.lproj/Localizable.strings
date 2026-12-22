@@ -19,256 +19,265 @@
 /* UPController.m:54 */
 "about %ld minute remaining" = "残り約 %ld 分";
 
-/* UPController.m:127, UPController.m:129, UPController.m:349, UPController.m:422 */
+/* UPController.m:127, UPController.m:129, UPController.m:367, UPController.m:440 */
 "NextBSD " = "NextBSD ";
 
-/* UPController.m:282, UPController.m:355, UPController.m:1055 */
+/* UPController.m:299, UPController.m:373, UPController.m:1082 */
 "Update" = "アップデート";
 
-/* UPController.m:350 */
+/* UPController.m:368 */
 "The NextBSD update" = "NextBSD のアップデート";
 
-/* UPController.m:350 */
+/* UPController.m:368 */
 "the NextBSD update" = "NextBSD のアップデート";
 
-/* UPController.m:357 */
+/* UPController.m:375 */
 "About Update" = "アップデートについて";
 
-/* UPController.m:360, UPController.m:429, UPController.m:436 */
+/* UPController.m:378, UPController.m:448, UPController.m:455 */
 "Check for Updates" = "アップデートを確認";
 
-/* UPController.m:363, UPController.m:432 */
+/* UPController.m:381, UPController.m:451 */
 "Installed Versions…" = "インストール済みのバージョン...";
 
-/* UPController.m:366 */
+/* UPController.m:384 */
 "Close" = "閉じる";
 
-/* UPController.m:368 */
+/* UPController.m:386 */
 "Hide" = "隠す";
 
-/* UPController.m:369 */
+/* UPController.m:387 */
 "Quit" = "終了";
 
-/* UPController.m:405 */
+/* UPController.m:423 */
 "Installed Versions" = "インストール済みのバージョン";
 
-/* UPController.m:406 */
+/* UPController.m:424 */
 "Go back to an earlier version of NextBSD. Your accounts, files and settings are the same in all of them." = "NextBSD の以前のバージョンに戻せます。アカウント、ファイル、設定はどのバージョンでも同じです。";
 
-/* UPController.m:413 */
+/* UPController.m:431 */
 "Done" = "完了";
 
-/* UPController.m:423 */
+/* UPController.m:441 */
 "Updated successfully." = "アップデートが完了しました。";
 
-/* UPController.m:424 */
+/* UPController.m:442 */
 "No updates available." = "利用できるアップデートはありません。";
 
-/* UPController.m:448, UPController.m:475 */
+/* UPController.m:467, UPController.m:494 */
 "Try Again" = "もう一度試す";
 
-/* UPController.m:455 */
+/* UPController.m:474 */
 "Checking for updates…" = "アップデートを確認中...";
 
-/* UPController.m:456 */
+/* UPController.m:475 */
 "Asking the NextBSD package repository what’s new." = "NextBSD のパッケージリポジトリに新しいものをたずねています。";
 
-/* UPController.m:462 */
+/* UPController.m:481 */
 "Stop" = "停止";
 
-/* UPController.m:469 */
+/* UPController.m:488 */
 "Can’t check for updates" = "アップデートを確認できません";
 
-/* UPController.m:470 */
+/* UPController.m:489 */
 "Update couldn’t reach the NextBSD package repository." = "NextBSD のパッケージリポジトリに接続できませんでした。";
 
-/* UPController.m:480 */
+/* UPController.m:499 */
 "Your computer doesn’t seem to be connected to the internet." = "コンピュータがインターネットに接続されていないようです。";
 
-/* UPController.m:482 */
+/* UPController.m:501 */
 "Check your WLAN or Ethernet connection, then try again. Nothing was changed." = "WLAN または Ethernet の接続を確認して、もう一度試してください。何も変更されていません。";
 
-/* UPController.m:491 */
+/* UPController.m:514 */
+"The %@ channel has this earlier version. You have NextBSD %@." = "%1$@ チャンネルにあるのはこの以前のバージョンです。現在は NextBSD %2$@ です。";
+
+/* UPController.m:518 */
 "An update for NextBSD is available. You have NextBSD %@." = "NextBSD のアップデートがあります。現在は NextBSD %@ です。";
 
-/* UPController.m:497 */
+/* UPController.m:524 */
 "Download" = "ダウンロード";
 
-/* UPController.m:505 */
+/* UPController.m:532 */
 "Downloading. You can keep working." = "ダウンロード中です。作業を続けられます。";
 
-/* UPController.m:510, UPController.m:529, UPController.m:1143, UPController.m:1304, UPController.m:1320, NBSettings/NBAuthorizationPanel.m:208, NBSettings/NBAuthorizationPanel.m:277 */
+/* UPController.m:537, UPController.m:556, UPController.m:1170, UPController.m:1457, UPController.m:1473, NBSettings/NBAuthorizationPanel.m:208, NBSettings/NBAuthorizationPanel.m:277 */
 "Cancel" = "キャンセル";
 
-/* UPController.m:517 */
+/* UPController.m:544 */
 "The download stopped" = "ダウンロードが止まりました";
 
-/* UPController.m:519 */
+/* UPController.m:546 */
 "%@ · %@ of %@ downloaded" = "%1$@ · %3$@ 中 %2$@ をダウンロード済み";
 
-/* UPController.m:532 */
+/* UPController.m:559 */
 "Retry" = "再試行";
 
-/* UPController.m:537 */
+/* UPController.m:564 */
 "The connection to the package repository was lost." = "パッケージリポジトリとの接続が切れました。";
 
-/* UPController.m:539 */
+/* UPController.m:566 */
 "What was downloaded is kept, so Retry continues where it stopped. Nothing was installed." = "ダウンロード済みの分は残っているので、「再試行」で続きから再開します。何もインストールされていません。";
 
-/* UPController.m:548 */
+/* UPController.m:575 */
 "%@ is ready to install" = "%@ をインストールできます";
 
-/* UPController.m:550 */
+/* UPController.m:577 */
 "Installing takes a few minutes. Your computer needs to restart when it’s done." = "インストールには数分かかります。終わったらコンピュータの再起動が必要です。";
 
-/* UPController.m:555 */
+/* UPController.m:582 */
 "Install Now…" = "今すぐインストール...";
 
-/* UPController.m:563 */
+/* UPController.m:590 */
 "Installing %@…" = "%@ をインストール中...";
 
-/* UPController.m:566 */
+/* UPController.m:593 */
 "Installing into a new boot environment. You can keep working; nothing changes until you restart." = "新しいブート環境にインストールしています。作業を続けられます。再起動するまで何も変わりません。";
 
-/* UPController.m:569 */
+/* UPController.m:596 */
 "Installing over the running system. Don’t turn off your computer." = "実行中のシステムに上書きインストールしています。コンピュータの電源を切らないでください。";
 
-/* UPController.m:576 */
+/* UPController.m:603 */
 "The update couldn’t be installed" = "アップデートをインストールできませんでした";
 
-/* UPController.m:581 */
+/* UPController.m:608 */
 "Try Again…" = "もう一度試す...";
 
-/* UPController.m:587, UPController.m:606 */
+/* UPController.m:614, UPController.m:633 */
 "Your system was not changed." = "システムは変更されていません。";
 
-/* UPController.m:589 */
+/* UPController.m:616 */
 "Update stopped and removed the incomplete copy. You’re still using NextBSD %@, exactly as before." = "アップデートを中止し、不完全なコピーを削除しました。これまでどおり NextBSD %@ を使っています。";
 
-/* UPController.m:597 */
+/* UPController.m:624 */
 "NextBSD is only partly updated." = "NextBSD は一部だけアップデートされています。";
 
-/* UPController.m:598 */
+/* UPController.m:625 */
 "Update stopped while installing packages, and without a backup they can’t be undone. Try again to finish the update. Until then, some apps may not work correctly." = "パッケージのインストール中にアップデートが止まりました。バックアップがないため元に戻せません。もう一度試してアップデートを完了してください。それまでは、一部のアプリが正しく動かないことがあります。";
 
-/* UPController.m:608 */
+/* UPController.m:635 */
 "Update stopped before installing anything. You’re still using NextBSD %@, exactly as before." = "何もインストールする前にアップデートが止まりました。これまでどおり NextBSD %@ を使っています。";
 
-/* UPController.m:619 */
+/* UPController.m:646 */
 "Restart required" = "再起動が必要です";
 
-/* UPController.m:621 */
+/* UPController.m:648 */
 "%@ is installed. Restart your computer to start using it." = "%@ がインストールされました。使い始めるにはコンピュータを再起動してください。";
 
-/* UPController.m:627 */
+/* UPController.m:654 */
 "Later" = "あとで";
 
-/* UPController.m:630 */
+/* UPController.m:657 */
 "Restart Now" = "今すぐ再起動";
 
-/* UPController.m:637 */
+/* UPController.m:664 */
 "%@ is installed alongside the system you’re using, and starts next time." = "%@ は現在のシステムと並べてインストールされ、次回から起動します。";
 
-/* UPController.m:641 */
+/* UPController.m:668 */
 "NextBSD %@ stays installed. If something goes wrong, go back to it in Installed Versions." = "NextBSD %@ はインストールされたまま残ります。問題が起きたら「インストール済みのバージョン」で戻せます。";
 
-/* UPController.m:649 */
+/* UPController.m:676 */
 "Save your work in other apps before you restart." = "再起動する前に、ほかのアプリで作業中の内容を保存してください。";
 
-/* UPController.m:660, UPController.m:673 */
+/* UPController.m:687, UPController.m:700 */
 "Restart to finish updating" = "再起動してアップデートを完了";
 
-/* UPController.m:661 */
+/* UPController.m:688 */
 "Restart your computer to finish updating." = "アップデートを完了するには、コンピュータを再起動してください。";
 
-/* UPController.m:665 */
+/* UPController.m:692 */
 "Log out, then click Restart in the login window." = "ログアウトして、ログインウインドウの「再起動」をクリックしてください。";
 
-/* UPController.m:675 */
+/* UPController.m:702 */
 "%@ is installed. It starts the next time you restart." = "%@ がインストールされました。次に再起動したときに起動します。";
 
-/* UPController.m:681 */
+/* UPController.m:708 */
 "Restart…" = "再起動...";
 
-/* UPController.m:688 */
+/* UPController.m:715 */
 "You’re still using NextBSD %@ until you restart." = "再起動するまでは NextBSD %@ のままです。";
 
-/* UPController.m:690 */
+/* UPController.m:717 */
 "You’re still using the earlier NextBSD until you restart." = "再起動するまでは以前の NextBSD のままです。";
 
-/* UPController.m:693 */
+/* UPController.m:720 */
 "The update waits in a new boot environment; the system you’re using hasn’t changed." = "アップデートは新しいブート環境で待機しています。現在のシステムは変わっていません。";
 
-/* UPController.m:696 */
+/* UPController.m:723 */
 "Some apps may behave oddly until you restart, because parts of the system were replaced while running." = "実行中にシステムの一部を置き換えたため、再起動するまで一部のアプリの動作がおかしくなることがあります。";
 
-/* UPController.m:759 */
+/* UPController.m:786 */
 "Download " = "ダウンロード ";
 
-/* UPController.m:877 */
+/* UPController.m:904 */
 "%@ of %@ · %@" = "%2$@ 中 %1$@ · %3$@";
 
-/* UPController.m:882 */
+/* UPController.m:909 */
 "%.1f MB/s" = "%.1f MB/秒";
 
-/* UPController.m:1108 */
+/* UPController.m:1135 */
 "install %@" = "%@ のインストール";
 
-/* UPController.m:1143 */
+/* UPController.m:1170 */
 "Restart now?" = "今すぐ再起動しますか?";
 
-/* UPController.m:1143, UPController.m:1304 */
+/* UPController.m:1170, UPController.m:1457 */
 "Restart" = "再起動";
 
-/* UPController.m:1147 */
+/* UPController.m:1174 */
 "Open apps will quit. Make sure your work is saved." = "開いているアプリは終了します。作業内容を保存したか確認してください。";
 
-/* UPController.m:1201 */
+/* UPController.m:1272 */
+"Update channel:" = "アップデートチャンネル:";
+
+/* UPController.m:1301 */
+"change the update channel" = "アップデートチャンネルの変更";
+
+/* UPController.m:1354 */
 "Update couldn’t list the installed versions." = "インストール済みのバージョンを一覧にできませんでした。";
 
-/* UPController.m:1213 */
+/* UPController.m:1366 */
 "Running" = "実行中";
 
-/* UPController.m:1213 */
+/* UPController.m:1366 */
 "Starts next" = "次回起動";
 
-/* UPController.m:1238 */
+/* UPController.m:1391 */
 "Remove…" = "削除...";
 
-/* UPController.m:1248 */
+/* UPController.m:1401 */
 "Restart Into…" = "このバージョンで再起動...";
 
-/* UPController.m:1260 */
+/* UPController.m:1413 */
 "Keep the" = "最新の";
 
-/* UPController.m:1276 */
+/* UPController.m:1429 */
 "most recent versions. Older ones are removed after an update." = "バージョンを残します。古いものはアップデート後に削除されます。";
 
-/* UPController.m:1294 */
+/* UPController.m:1447 */
 "the version you’re using" = "使用中のバージョン";
 
-/* UPController.m:1303 */
+/* UPController.m:1456 */
 "Restart into %@?" = "%@ で再起動しますか?";
 
-/* UPController.m:1307 */
+/* UPController.m:1460 */
 "Apps and system files go back to %@. Your accounts, files and settings stay as they are. %@ stays installed, and you can come back to it here." = "アプリとシステムファイルは %1$@ に戻ります。アカウント、ファイル、設定はそのままです。%2$@ はインストールされたまま残り、ここから戻れます。";
 
-/* UPController.m:1319 */
+/* UPController.m:1472 */
 "Remove %@?" = "%@ を削除しますか?";
 
-/* UPController.m:1320 */
+/* UPController.m:1473 */
 "Remove" = "削除";
 
-/* UPController.m:1323 */
+/* UPController.m:1476 */
 "This frees %@. Your accounts, files and settings aren’t affected, but you won’t be able to go back to this version." = "%@ の空きができます。アカウント、ファイル、設定には影響しませんが、このバージョンには戻せなくなります。";
 
-/* UPController.m:1343 */
+/* UPController.m:1496 */
 "restart into %@" = "%@ での再起動";
 
-/* UPController.m:1360 */
+/* UPController.m:1513 */
 "remove %@" = "%@ の削除";
 
-/* UPController.m:1383 */
+/* UPController.m:1536 */
 "change how many versions are kept" = "残すバージョン数の変更";
 
 /* NBSettings/NBAuthorization.m:168 */

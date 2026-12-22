@@ -1269,7 +1269,7 @@ UPChannelTitle (NSString *name)
   if (channels == nil)
     return y;
   y += UPGroupGap;
-  label = UPLabel (@"Update channel:", [NSFont systemFontOfSize:13], 160);
+  label = UPLabel (NSLocalizedString(@"Update channel:", nil), [NSFont systemFontOfSize:13], 160);
   [label sizeToFit];
   [label setFrameOrigin:NSMakePoint (UPTextX, y + 2)];
   [content addSubview:label];
@@ -1298,7 +1298,7 @@ UPChannelTitle (NSString *name)
   if (name == nil || [name isEqualToString:channel])
     return;
   if (![NBAuthorizationPanel obtainAuthorization:installAuth
-                                          reason:@"change the update channel"
+                                          reason:NSLocalizedString(@"change the update channel", nil)
                                        forWindow:window])
     {
       [sender selectItemWithTitle:UPChannelTitle (channel)];

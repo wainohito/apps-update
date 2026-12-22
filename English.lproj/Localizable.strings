@@ -19,256 +19,265 @@
 /* UPController.m:54 */
 "about %ld minute remaining" = "about %ld minute remaining";
 
-/* UPController.m:127, UPController.m:129, UPController.m:349, UPController.m:422 */
+/* UPController.m:127, UPController.m:129, UPController.m:367, UPController.m:440 */
 "NextBSD " = "NextBSD ";
 
-/* UPController.m:282, UPController.m:355, UPController.m:1055 */
+/* UPController.m:299, UPController.m:373, UPController.m:1082 */
 "Update" = "Update";
 
-/* UPController.m:350 */
+/* UPController.m:368 */
 "The NextBSD update" = "The NextBSD update";
 
-/* UPController.m:350 */
+/* UPController.m:368 */
 "the NextBSD update" = "the NextBSD update";
 
-/* UPController.m:357 */
+/* UPController.m:375 */
 "About Update" = "About Update";
 
-/* UPController.m:360, UPController.m:429, UPController.m:436 */
+/* UPController.m:378, UPController.m:448, UPController.m:455 */
 "Check for Updates" = "Check for Updates";
 
-/* UPController.m:363, UPController.m:432 */
+/* UPController.m:381, UPController.m:451 */
 "Installed Versions…" = "Installed Versions…";
 
-/* UPController.m:366 */
+/* UPController.m:384 */
 "Close" = "Close";
 
-/* UPController.m:368 */
+/* UPController.m:386 */
 "Hide" = "Hide";
 
-/* UPController.m:369 */
+/* UPController.m:387 */
 "Quit" = "Quit";
 
-/* UPController.m:405 */
+/* UPController.m:423 */
 "Installed Versions" = "Installed Versions";
 
-/* UPController.m:406 */
+/* UPController.m:424 */
 "Go back to an earlier version of NextBSD. Your accounts, files and settings are the same in all of them." = "Go back to an earlier version of NextBSD. Your accounts, files and settings are the same in all of them.";
 
-/* UPController.m:413 */
+/* UPController.m:431 */
 "Done" = "Done";
 
-/* UPController.m:423 */
+/* UPController.m:441 */
 "Updated successfully." = "Updated successfully.";
 
-/* UPController.m:424 */
+/* UPController.m:442 */
 "No updates available." = "No updates available.";
 
-/* UPController.m:448, UPController.m:475 */
+/* UPController.m:467, UPController.m:494 */
 "Try Again" = "Try Again";
 
-/* UPController.m:455 */
+/* UPController.m:474 */
 "Checking for updates…" = "Checking for updates…";
 
-/* UPController.m:456 */
+/* UPController.m:475 */
 "Asking the NextBSD package repository what’s new." = "Asking the NextBSD package repository what’s new.";
 
-/* UPController.m:462 */
+/* UPController.m:481 */
 "Stop" = "Stop";
 
-/* UPController.m:469 */
+/* UPController.m:488 */
 "Can’t check for updates" = "Can’t check for updates";
 
-/* UPController.m:470 */
+/* UPController.m:489 */
 "Update couldn’t reach the NextBSD package repository." = "Update couldn’t reach the NextBSD package repository.";
 
-/* UPController.m:480 */
+/* UPController.m:499 */
 "Your computer doesn’t seem to be connected to the internet." = "Your computer doesn’t seem to be connected to the internet.";
 
-/* UPController.m:482 */
+/* UPController.m:501 */
 "Check your WLAN or Ethernet connection, then try again. Nothing was changed." = "Check your WLAN or Ethernet connection, then try again. Nothing was changed.";
 
-/* UPController.m:491 */
+/* UPController.m:514 */
+"The %@ channel has this earlier version. You have NextBSD %@." = "The %@ channel has this earlier version. You have NextBSD %@.";
+
+/* UPController.m:518 */
 "An update for NextBSD is available. You have NextBSD %@." = "An update for NextBSD is available. You have NextBSD %@.";
 
-/* UPController.m:497 */
+/* UPController.m:524 */
 "Download" = "Download";
 
-/* UPController.m:505 */
+/* UPController.m:532 */
 "Downloading. You can keep working." = "Downloading. You can keep working.";
 
-/* UPController.m:510, UPController.m:529, UPController.m:1143, UPController.m:1304, UPController.m:1320, NBSettings/NBAuthorizationPanel.m:208, NBSettings/NBAuthorizationPanel.m:277 */
+/* UPController.m:537, UPController.m:556, UPController.m:1170, UPController.m:1457, UPController.m:1473, NBSettings/NBAuthorizationPanel.m:208, NBSettings/NBAuthorizationPanel.m:277 */
 "Cancel" = "Cancel";
 
-/* UPController.m:517 */
+/* UPController.m:544 */
 "The download stopped" = "The download stopped";
 
-/* UPController.m:519 */
+/* UPController.m:546 */
 "%@ · %@ of %@ downloaded" = "%@ · %@ of %@ downloaded";
 
-/* UPController.m:532 */
+/* UPController.m:559 */
 "Retry" = "Retry";
 
-/* UPController.m:537 */
+/* UPController.m:564 */
 "The connection to the package repository was lost." = "The connection to the package repository was lost.";
 
-/* UPController.m:539 */
+/* UPController.m:566 */
 "What was downloaded is kept, so Retry continues where it stopped. Nothing was installed." = "What was downloaded is kept, so Retry continues where it stopped. Nothing was installed.";
 
-/* UPController.m:548 */
+/* UPController.m:575 */
 "%@ is ready to install" = "%@ is ready to install";
 
-/* UPController.m:550 */
+/* UPController.m:577 */
 "Installing takes a few minutes. Your computer needs to restart when it’s done." = "Installing takes a few minutes. Your computer needs to restart when it’s done.";
 
-/* UPController.m:555 */
+/* UPController.m:582 */
 "Install Now…" = "Install Now…";
 
-/* UPController.m:563 */
+/* UPController.m:590 */
 "Installing %@…" = "Installing %@…";
 
-/* UPController.m:566 */
+/* UPController.m:593 */
 "Installing into a new boot environment. You can keep working; nothing changes until you restart." = "Installing into a new boot environment. You can keep working; nothing changes until you restart.";
 
-/* UPController.m:569 */
+/* UPController.m:596 */
 "Installing over the running system. Don’t turn off your computer." = "Installing over the running system. Don’t turn off your computer.";
 
-/* UPController.m:576 */
+/* UPController.m:603 */
 "The update couldn’t be installed" = "The update couldn’t be installed";
 
-/* UPController.m:581 */
+/* UPController.m:608 */
 "Try Again…" = "Try Again…";
 
-/* UPController.m:587, UPController.m:606 */
+/* UPController.m:614, UPController.m:633 */
 "Your system was not changed." = "Your system was not changed.";
 
-/* UPController.m:589 */
+/* UPController.m:616 */
 "Update stopped and removed the incomplete copy. You’re still using NextBSD %@, exactly as before." = "Update stopped and removed the incomplete copy. You’re still using NextBSD %@, exactly as before.";
 
-/* UPController.m:597 */
+/* UPController.m:624 */
 "NextBSD is only partly updated." = "NextBSD is only partly updated.";
 
-/* UPController.m:598 */
+/* UPController.m:625 */
 "Update stopped while installing packages, and without a backup they can’t be undone. Try again to finish the update. Until then, some apps may not work correctly." = "Update stopped while installing packages, and without a backup they can’t be undone. Try again to finish the update. Until then, some apps may not work correctly.";
 
-/* UPController.m:608 */
+/* UPController.m:635 */
 "Update stopped before installing anything. You’re still using NextBSD %@, exactly as before." = "Update stopped before installing anything. You’re still using NextBSD %@, exactly as before.";
 
-/* UPController.m:619 */
+/* UPController.m:646 */
 "Restart required" = "Restart required";
 
-/* UPController.m:621 */
+/* UPController.m:648 */
 "%@ is installed. Restart your computer to start using it." = "%@ is installed. Restart your computer to start using it.";
 
-/* UPController.m:627 */
+/* UPController.m:654 */
 "Later" = "Later";
 
-/* UPController.m:630 */
+/* UPController.m:657 */
 "Restart Now" = "Restart Now";
 
-/* UPController.m:637 */
+/* UPController.m:664 */
 "%@ is installed alongside the system you’re using, and starts next time." = "%@ is installed alongside the system you’re using, and starts next time.";
 
-/* UPController.m:641 */
+/* UPController.m:668 */
 "NextBSD %@ stays installed. If something goes wrong, go back to it in Installed Versions." = "NextBSD %@ stays installed. If something goes wrong, go back to it in Installed Versions.";
 
-/* UPController.m:649 */
+/* UPController.m:676 */
 "Save your work in other apps before you restart." = "Save your work in other apps before you restart.";
 
-/* UPController.m:660, UPController.m:673 */
+/* UPController.m:687, UPController.m:700 */
 "Restart to finish updating" = "Restart to finish updating";
 
-/* UPController.m:661 */
+/* UPController.m:688 */
 "Restart your computer to finish updating." = "Restart your computer to finish updating.";
 
-/* UPController.m:665 */
+/* UPController.m:692 */
 "Log out, then click Restart in the login window." = "Log out, then click Restart in the login window.";
 
-/* UPController.m:675 */
+/* UPController.m:702 */
 "%@ is installed. It starts the next time you restart." = "%@ is installed. It starts the next time you restart.";
 
-/* UPController.m:681 */
+/* UPController.m:708 */
 "Restart…" = "Restart…";
 
-/* UPController.m:688 */
+/* UPController.m:715 */
 "You’re still using NextBSD %@ until you restart." = "You’re still using NextBSD %@ until you restart.";
 
-/* UPController.m:690 */
+/* UPController.m:717 */
 "You’re still using the earlier NextBSD until you restart." = "You’re still using the earlier NextBSD until you restart.";
 
-/* UPController.m:693 */
+/* UPController.m:720 */
 "The update waits in a new boot environment; the system you’re using hasn’t changed." = "The update waits in a new boot environment; the system you’re using hasn’t changed.";
 
-/* UPController.m:696 */
+/* UPController.m:723 */
 "Some apps may behave oddly until you restart, because parts of the system were replaced while running." = "Some apps may behave oddly until you restart, because parts of the system were replaced while running.";
 
-/* UPController.m:759 */
+/* UPController.m:786 */
 "Download " = "Download ";
 
-/* UPController.m:877 */
+/* UPController.m:904 */
 "%@ of %@ · %@" = "%@ of %@ · %@";
 
-/* UPController.m:882 */
+/* UPController.m:909 */
 "%.1f MB/s" = "%.1f MB/s";
 
-/* UPController.m:1108 */
+/* UPController.m:1135 */
 "install %@" = "install %@";
 
-/* UPController.m:1143 */
+/* UPController.m:1170 */
 "Restart now?" = "Restart now?";
 
-/* UPController.m:1143, UPController.m:1304 */
+/* UPController.m:1170, UPController.m:1457 */
 "Restart" = "Restart";
 
-/* UPController.m:1147 */
+/* UPController.m:1174 */
 "Open apps will quit. Make sure your work is saved." = "Open apps will quit. Make sure your work is saved.";
 
-/* UPController.m:1201 */
+/* UPController.m:1272 */
+"Update channel:" = "Update channel:";
+
+/* UPController.m:1301 */
+"change the update channel" = "change the update channel";
+
+/* UPController.m:1354 */
 "Update couldn’t list the installed versions." = "Update couldn’t list the installed versions.";
 
-/* UPController.m:1213 */
+/* UPController.m:1366 */
 "Running" = "Running";
 
-/* UPController.m:1213 */
+/* UPController.m:1366 */
 "Starts next" = "Starts next";
 
-/* UPController.m:1238 */
+/* UPController.m:1391 */
 "Remove…" = "Remove…";
 
-/* UPController.m:1248 */
+/* UPController.m:1401 */
 "Restart Into…" = "Restart Into…";
 
-/* UPController.m:1260 */
+/* UPController.m:1413 */
 "Keep the" = "Keep the";
 
-/* UPController.m:1276 */
+/* UPController.m:1429 */
 "most recent versions. Older ones are removed after an update." = "most recent versions. Older ones are removed after an update.";
 
-/* UPController.m:1294 */
+/* UPController.m:1447 */
 "the version you’re using" = "the version you’re using";
 
-/* UPController.m:1303 */
+/* UPController.m:1456 */
 "Restart into %@?" = "Restart into %@?";
 
-/* UPController.m:1307 */
+/* UPController.m:1460 */
 "Apps and system files go back to %@. Your accounts, files and settings stay as they are. %@ stays installed, and you can come back to it here." = "Apps and system files go back to %@. Your accounts, files and settings stay as they are. %@ stays installed, and you can come back to it here.";
 
-/* UPController.m:1319 */
+/* UPController.m:1472 */
 "Remove %@?" = "Remove %@?";
 
-/* UPController.m:1320 */
+/* UPController.m:1473 */
 "Remove" = "Remove";
 
-/* UPController.m:1323 */
+/* UPController.m:1476 */
 "This frees %@. Your accounts, files and settings aren’t affected, but you won’t be able to go back to this version." = "This frees %@. Your accounts, files and settings aren’t affected, but you won’t be able to go back to this version.";
 
-/* UPController.m:1343 */
+/* UPController.m:1496 */
 "restart into %@" = "restart into %@";
 
-/* UPController.m:1360 */
+/* UPController.m:1513 */
 "remove %@" = "remove %@";
 
-/* UPController.m:1383 */
+/* UPController.m:1536 */
 "change how many versions are kept" = "change how many versions are kept";
 
 /* NBSettings/NBAuthorization.m:168 */
